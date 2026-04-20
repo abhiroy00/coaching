@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>SmartCoach AI | Get 50-100 New Student Leads Every Month</title>
+    <meta name="description" content="AI-powered LMS + CRM + WhatsApp automation to fill your coaching batches faster. Get 50-100 new student leads monthly.">
+    <meta name="keywords" content="coaching business automation, LMS for coaches, CRM for coaching institutes, lead generation, student admissions">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Back to Main Site Link -->
+<div class="main-site-bar">
+    <div class="container">
+        <a href="https://innovativeais.com" class="back-link">← Back to Innovative AI Solutions</a>
+    </div>
+</div>
+
+<!-- Announcement Banner -->
+<div class="top-banner" id="promoBanner">
+    <div class="container banner-container">
+        <span>🎓 <strong>Limited Launch Offer:</strong> First 20 institutes get 30% off + free CRM setup.</span>
+        <a href="#" onclick="openModal('callbackModal'); return false;">Claim Your Spot →</a>
+        <button class="banner-close" onclick="closeBanner()">✕</button>
+    </div>
+</div>
+
+<!-- Hero Section - UPDATED with High-Converting Copy -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <h1>Get 50–100 New Student Leads Every Month for Your Coaching Institute</h1>
+                <p class="hero-subtitle">AI-powered LMS + CRM + WhatsApp automation to fill your batches faster</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="openModal('demoModal')">
+                        Book Free Demo
+                    </button>
+                    <button class="btn-outline" onclick="window.open('https://wa.me/917464099059', '_blank')">
+                        💬 Chat on WhatsApp
+                    </button>
+                </div>
+                <div class="hero-features">
+                    <span>✓ Trusted by 100+ coaching institutes across India</span>
+                </div>
+            </div>
+            <div class="hero-form-wrapper">
+                <div class="form-card">
+                    <h3>✨ Get Free Proposal</h3>
+                    <form id="quickLeadForm" onsubmit="submitForm(event, this)">
+                        <input type="hidden" name="action" value="quick_demo">
+                        <div class="input-group">
+                            <input type="text" name="first_name" placeholder="Your Name" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="tel" name="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" name="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" name="institute" placeholder="Institute Name">
+                        </div>
+                        <button type="submit" class="btn-primary btn-full">🚀 Book Free Demo →</button>
+                    </form>
+                    <p class="form-note">✔️ No credit card | 15-min setup | Free support</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- QUICK RESULTS STRIP - NEW -->
+<section class="results-strip">
+    <div class="container">
+        <p class="results-label">📊 In the last 30 days:</p>
+        <div class="results-grid">
+            <div class="result-item">
+                <span class="result-number">1,200+</span>
+                <span class="result-text">leads generated</span>
+            </div>
+            <div class="result-item">
+                <span class="result-number">300+</span>
+                <span class="result-text">demo bookings</span>
+            </div>
+            <div class="result-item">
+                <span class="result-number">180+</span>
+                <span class="result-text">student admissions</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Problem Section - UPDATED -->
+<section class="problem-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Struggling to fill your batches?</h2>
+            <p class="section-subtitle">You're not alone. Most coaching institutes face the same challenges.</p>
+        </div>
+        <div class="problems-grid">
+            <div class="problem-item">
+                <span class="problem-emoji">❌</span>
+                <span>Low admissions despite spending on ads</span>
+            </div>
+            <div class="problem-item">
+                <span class="problem-emoji">❌</span>
+                <span>Leads come but no follow-up → lost students</span>
+            </div>
+            <div class="problem-item">
+                <span class="problem-emoji">❌</span>
+                <span>Managing everything on Excel & WhatsApp chaos</span>
+            </div>
+            <div class="problem-item">
+                <span class="problem-emoji">❌</span>
+                <span>No system = inconsistent growth</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Solution Section - UPDATED -->
+<section class="solution-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>One system to automate your entire coaching business</h2>
+        </div>
+        <div class="solutions-grid">
+            <div class="solution-item">
+                <span class="solution-check">✅</span>
+                <span>Capture leads automatically from ads</span>
+            </div>
+            <div class="solution-item">
+                <span class="solution-check">✅</span>
+                <span>Auto follow-up via WhatsApp (no manual calling)</span>
+            </div>
+            <div class="solution-item">
+                <span class="solution-check">✅</span>
+                <span>Track every student from inquiry → admission</span>
+            </div>
+            <div class="solution-item">
+                <span class="solution-check">✅</span>
+                <span>Manage classes, fees & performance in one dashboard</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Benefits Section - RESULT-DRIVEN -->
+<section class="benefits">
+    <div class="container">
+       <div class="section-header">
+    <img class="statistics" src="./img/icons/statistics.png" alt="Statistics icon">
+    <h2 style="position: relative; top: 20px;">What you'll achieve with SmartCoach AI</h2>
+</div>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <img src="./img/icons/bar-chart.png" alt="">
+                </div>
+                <h3>2X more admissions</h3>
+                <p>within 60 days of using our automated system</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <img src="./img/icons/benefits.png" alt="">
+                </div>
+                <h3>Save 20+ hours/week</h3>
+                <p>eliminate manual follow-ups and admin work</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <img src="./img/icons/customer.png" alt="">
+
+                </div>
+                <h3>Increase revenue by 30%</h3>
+                <p>through better retention and upsell opportunities</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <img src="./img/icons/statistics.png" alt="">
+                </div>
+                <h3>Full visibility</h3>
+                <p>of your entire business performance in one place</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section - SIMPLIFIED -->
+<section class="features">
+    <div class="container">
+        <div class="section-header">
+            <h2>Everything you need in one platform</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Lead generation system</h3>
+                <p>Capture and nurture leads automatically</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+                <h3>WhatsApp automation</h3>
+                <p>Auto follow-ups that convert</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+                <h3>LMS (courses + classes)</h3>
+                <p>Manage all your content in one place</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💳</div>
+                <h3>Fee & payment tracking</h3>
+                <p>Automated reminders and collections</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Analytics dashboard</h3>
+                <p>Real-time insights into your business</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing Section with ROI Line -->
+<section class="pricing">
+    <div class="container">
+        <div class="section-header">
+            <h2>Simple, Transparent Pricing</h2>
+            <p class="section-subtitle">ROI of just 2 students = full cost recovered</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Starter</h3>
+                <div class="pricing-price">₹4,999<span>/month</span></div>
+                <ul class="pricing-features">
+                    <li>✓ Up to 100 students</li>
+                    <li>✓ Basic LMS features</li>
+                    <li>✓ Lead capture forms</li>
+                    <li>✓ Email support</li>
+                </ul>
+                <button class="btn-outline" onclick="openModal('demoModal')">Get Started</button>
+            </div>
+            <div class="pricing-card popular">
+                <div class="popular-badge">Most Popular</div>
+                <h3>Professional</h3>
+                <div class="pricing-price">₹9,999<span>/month</span></div>
+                <ul class="pricing-features">
+                    <li>✓ Up to 500 students</li>
+                    <li>✓ Full LMS + CRM</li>
+                    <li>✓ WhatsApp automation</li>
+                    <li>✓ Priority support 24/7</li>
+                    <li>✓ Advanced analytics</li>
+                </ul>
+                <button class="btn-primary" onclick="openModal('demoModal')">Start Free Trial</button>
+            </div>
+            <div class="pricing-card">
+                <h3>Enterprise</h3>
+                <div class="pricing-price">Custom</div>
+                <ul class="pricing-features">
+                    <li>✓ Unlimited students</li>
+                    <li>✓ Dedicated account manager</li>
+                    <li>✓ Custom feature development</li>
+                    <li>✓ API access</li>
+                </ul>
+                <button class="btn-outline" onclick="openModal('consultationModal')">Contact Sales</button>
+            </div>
+        </div>
+        <p class="pricing-roi-note">🎯 <strong>ROI insight:</strong> Just 2 new students cover your monthly investment. Everything beyond is pure growth.</p>
+    </div>
+</section>
+
+<!-- Screenshot Showcase -->
+<section class="screenshot-showcase">
+    <div class="container">
+        <div class="section-header">
+            <h2>See Our Platform in Action</h2>
+            <p class="section-subtitle">Real dashboard screenshots from our AI-powered lead generation system</p>
+        </div>
+        <div class="screenshot-grid">
+            <div class="screenshot-card" onclick="openLightbox('img/screenshots/x.jpg', 'Lead Management Dashboard - Track and organize all your coaching leads')">
+                <span class="screenshot-badge">Lead CRM</span>
+                <img src="./img/screenshot/x.jpg" alt="Lead Management Dashboard" onerror="this.src='https://placehold.co/600x400/1e293b/3b82f6?text=Lead+CRM+Dashboard'">
+                <div class="screenshot-overlay">
+                    <p>📊 Smart Lead Management with AI Scoring</p>
+                </div>
+            </div>
+            <div class="screenshot-card" onclick="openLightbox('img/screenshots/y.jpg', 'Campaign Analytics Dashboard - Track performance metrics')">
+                <span class="screenshot-badge">Analytics</span>
+                <img src="./img/screenshot/y.jpg" alt="Campaign Analytics Dashboard" onerror="this.src='https://placehold.co/600x400/1e293b/3b82f6?text=Analytics+Dashboard'">
+                <div class="screenshot-overlay">
+                    <p>📈 Real-time Campaign Performance Metrics</p>
+                </div>
+            </div>
+            <div class="screenshot-card" onclick="openLightbox('img/screenshots/z.jpg', 'Live Activity Feed - Real-time lead tracking')">
+                <span class="screenshot-badge">Live Activity</span>
+                <img src="./img/screenshot/z.jpg" alt="Live Activity Feed" onerror="this.src='https://placehold.co/600x400/1e293b/3b82f6?text=Live+Activity+Feed'">
+                <div class="screenshot-overlay">
+                    <p>🔄 Live Lead Scraping & Activity Monitoring</p>
+                </div>
+            </div>
+        </div>
+        <p class="demo-note" style="color: rgba(255,255,255,0.6); margin-top: 30px;">✨ Click on any screenshot to enlarge • Real data from actual deployments</p>
+    </div>
+</section>
+
+<!-- Demo Video Section -->
+<section class="demo">
+    <div class="container">
+        <div class="section-header">
+            <h2>See SmartCoach AI in action</h2>
+            <p class="section-subtitle">Watch a quick demo — automate enrollment, track leads & engage students.</p>
+        </div>
+        <div class="demo-video" onclick="playDemo()">
+            <div class="video-placeholder">
+                <div class="play-icon">▶️</div>
+                <p class="video-text">Click to play interactive demo</p>
+                <small>LMS + CRM + WhatsApp Automation — 2 min preview</small>
+            </div>
+        </div>
+        <p class="demo-note">🔒 Actual dashboard screenshots available on request</p>
+    </div>
+</section>
+
+<!-- Testimonials Section - UPDATED with Realistic Copy -->
+<section class="testimonials">
+    <div class="container">
+        <div class="section-header">
+            <h2>💬 Trusted by coaching leaders</h2>
+            <p class="section-subtitle">Real results from institutes like yours</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p class="testimonial-text">“We went from 200 to 500+ students in 4 months using this system. The automated lead capture changed everything.”</p>
+                <div class="testimonial-author">— Ritu Sharma, Director, Apex Academy</div>
+                <div class="testimonial-stars">★★★★★</div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">“WhatsApp automation alone saved our team 3 hours daily. Now we focus on teaching, not chasing leads.”</p>
+                <div class="testimonial-author">— Ankit Verma, Founder, CodeZen Jr.</div>
+                <div class="testimonial-stars">★★★★★</div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">“The all-in-one platform helped us scale from 200 to 550+ active students. Best decision we made.”</p>
+                <div class="testimonial-author">— Neha Mehta, CEO, BrightFuture</div>
+                <div class="testimonial-stars">★★★★★</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq">
+    <div class="container">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+            <p class="section-subtitle">Everything you need to know about SmartCoach AI</p>
+        </div>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>How long does it take to set up?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">Most coaching institutes are up and running within 2-3 days. We provide full onboarding support and training for your staff.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Can I migrate my existing student data?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">Yes! Our team will help you migrate all your student data, course content, and fee records from Excel or other systems.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Is there a contract or cancellation fee?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">No long-term contracts. You can cancel anytime. We offer month-to-month billing with no hidden fees.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Do you provide training for my teachers?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">Absolutely! We provide video tutorials, documentation, and live training sessions for all your staff members.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Lead Magnet Section -->
+<section class="lead-magnet">
+    <div class="container">
+        <div class="lead-magnet-card">
+            <div class="lead-magnet-content">
+                <span class="lead-magnet-badge">📚 FREE RESOURCE</span>
+                <h2>Download "The Ultimate Guide to Coaching Business Growth"</h2>
+                <p>Learn the exact strategies used by top coaching institutes to double their student enrollment in 90 days.</p>
+                <ul class="lead-magnet-list">
+                    <li>✓ 10 proven lead generation tactics</li>
+                    <li>✓ WhatsApp marketing templates that convert</li>
+                    <li>✓ Fee collection automation strategies</li>
+                    <li>✓ Student retention playbook</li>
+                </ul>
+            </div>
+            <div class="lead-magnet-form">
+                <div class="form-card">
+                    <h3>📥 Get Your Free Guide</h3>
+                    <form onsubmit="submitLeadMagnet(event, this)">
+                        <input type="hidden" name="action" value="lead_magnet">
+                        <div class="input-group">
+                            <input type="text" name="first_name" placeholder="Your Name" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" name="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" name="institute" placeholder="Institute Name">
+                        </div>
+                        <button type="submit" class="btn-primary btn-full">📖 Download Free Guide →</button>
+                    </form>
+                    <p class="form-note">✔️ Instant download | No spam ever</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Final CTA Section - UPDATED -->
+<section class="final-cta">
+    <div class="container">
+        <div class="cta-card">
+            <h2>🎯 Ready to fill your next batch?</h2>
+            <p>Join 100+ successful coaching institutes using SmartCoach AI to automate their growth.</p>
+            <div class="cta-buttons">
+                <button class="btn-primary btn-white" onclick="openModal('demoModal')">🚀 Book Free Demo →</button>
+                <button class="btn-outline btn-transparent" onclick="window.open('https://wa.me/917464099059', '_blank')">💬 Talk on WhatsApp →</button>
+            </div>
+            <p class="cta-note">✔️ No spam. 100% personalized walkthrough. Free 30-min consultation.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Lightbox Modal -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+    <img id="lightbox-img" src="" alt="Screenshot">
+    <div id="lightbox-caption" class="lightbox-caption"></div>
+</div>
+
+<!-- Modals -->
+<div id="demoModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeModal('demoModal')">&times;</span>
+        <h3>📅 Book a Live Demo</h3>
+        <form onsubmit="submitForm(event, this)">
+            <input type="hidden" name="action" value="book_demo">
+            <div class="input-group"><input type="text" name="first_name" placeholder="Full Name" required></div>
+            <div class="input-group"><input type="tel" name="phone" placeholder="Phone Number" required></div>
+            <div class="input-group"><input type="email" name="email" placeholder="Email Address" required></div>
+            <div class="input-group"><input type="text" name="institute" placeholder="Institute Name"></div>
+            <div class="input-group"><input type="date" name="demo_date"></div>
+            <div class="input-group"><input type="time" name="demo_time"></div>
+            <div class="input-group"><textarea name="message" rows="3" placeholder="Any specific requirements?"></textarea></div>
+            <button type="submit" class="btn-primary btn-full">Submit Demo Request</button>
+        </form>
+    </div>
+</div>
+
+<div id="callbackModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeModal('callbackModal')">&times;</span>
+        <h3>📞 Request a Callback</h3>
+        <form onsubmit="submitForm(event, this)">
+            <input type="hidden" name="action" value="callback_request">
+            <div class="input-group"><input type="text" name="first_name" placeholder="Full Name" required></div>
+            <div class="input-group"><input type="tel" name="phone" placeholder="Phone Number" required></div>
+            <div class="input-group"><input type="email" name="email" placeholder="Email Address" required></div>
+            <div class="input-group"><input type="text" name="institute" placeholder="Institute Name"></div>
+            <div class="input-group"><input type="date" name="demo_date" required></div>
+            <div class="input-group"><input type="time" name="demo_time"></div>
+            <button type="submit" class="btn-primary btn-full">Request Callback</button>
+        </form>
+    </div>
+</div>
+
+<div id="consultationModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeModal('consultationModal')">&times;</span>
+        <h3>🎧 Free 30-Min Consultation</h3>
+        <form onsubmit="submitForm(event, this)">
+            <input type="hidden" name="action" value="consultation">
+            <div class="input-group"><input type="text" name="first_name" placeholder="Full Name" required></div>
+            <div class="input-group"><input type="tel" name="phone" placeholder="Phone Number" required></div>
+            <div class="input-group"><input type="email" name="email" placeholder="Email Address" required></div>
+            <div class="input-group"><input type="text" name="institute" placeholder="Institute Name"></div>
+            <div class="input-group"><textarea name="message" rows="3" placeholder="Tell us about your coaching business..."></textarea></div>
+            <button type="submit" class="btn-primary btn-full">Book Free Consultation</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <p>© 2025 SmartCoach AI — A service by <a href="https://innovativeais.com">Innovative AI Solutions</a></p>
+        <p class="footer-small">Empowering coaching institutes with LMS + CRM + AI automation</p>
+    </div>
+</footer>
+
+<script src="coaching_save.php"></script>
+<script>
+    function openModal(id) { document.getElementById(id).style.display = 'flex'; }
+    function closeModal(id) { document.getElementById(id).style.display = 'none'; }
+    function closeBanner() { document.getElementById('promoBanner').style.display = 'none'; }
+    function playDemo() { alert('🎬 Full product demo: Request a personalized video tour. Contact us for live preview!'); }
+    
+    // Lightbox functions
+    function openLightbox(imgSrc, caption) {
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+        
+        lightboxImg.src = imgSrc;
+        lightboxCaption.textContent = caption || 'Screenshot Preview';
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+    
+    function closeLightbox() {
+        const lightbox = document.getElementById('lightbox');
+        lightbox.classList.remove('active');
+        document.body.style.overflow = '';
+    }
+    
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') { closeLightbox(); }
+    });
+    
+    function toggleFaq(element) {
+        const faqItem = element.parentElement;
+        const answer = faqItem.querySelector('.faq-answer');
+        const icon = element.querySelector('.faq-icon');
+        
+        if (answer.style.display === 'block') {
+            answer.style.display = 'none';
+            icon.textContent = '+';
+        } else {
+            answer.style.display = 'block';
+            icon.textContent = '−';
+        }
+    }
+    
+    window.onclick = function(event) {
+        if (event.target.classList.contains('modal')) event.target.style.display = 'none';
+        if (event.target.classList.contains('lightbox')) closeLightbox();
+    }
+    
+    async function submitForm(event, form) {
+        event.preventDefault();
+        const formData = new FormData(form);
+        const btn = form.querySelector('button[type="submit"]');
+        const originalText = btn.innerHTML;
+        btn.innerHTML = '⏳ Submitting...';
+        btn.disabled = true;
+        
+        try {
+            const response = await fetch('coaching_save.php', { method: 'POST', body: formData });
+            const result = await response.json();
+            if (result.success) {
+                alert(result.message);
+                const modal = form.closest('.modal');
+                if (modal) modal.style.display = 'none';
+                form.reset();
+                if (result.redirect) window.open(result.redirect, '_blank');
+            } else {
+                alert('Error: ' + result.message);
+            }
+        } catch (error) {
+            alert('Network error. Please check your connection and try again.');
+        } finally {
+            btn.innerHTML = originalText;
+            btn.disabled = false;
+        }
+    }
+    
+    async function submitLeadMagnet(event, form) {
+        event.preventDefault();
+        const formData = new FormData(form);
+        const btn = form.querySelector('button[type="submit"]');
+        const originalText = btn.innerHTML;
+        btn.innerHTML = '⏳ Downloading...';
+        btn.disabled = true;
+        
+        try {
+            const response = await fetch('coaching_save.php', { method: 'POST', body: formData });
+            const result = await response.json();
+            if (result.success) {
+                alert('Thank you! Check your email for the download link.');
+                form.reset();
+            } else {
+                alert('Error: ' + result.message);
+            }
+        } catch (error) {
+            alert('Network error. Please try again.');
+        } finally {
+            btn.innerHTML = originalText;
+            btn.disabled = false;
+        }
+    }
+    
+    document.querySelectorAll('.faq-answer').forEach(answer => {
+        answer.style.display = 'none';
+    });
+</script>
+</body>
+</html>
